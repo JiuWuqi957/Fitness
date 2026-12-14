@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的笔记</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="brand-title">我的笔记</div>
+        <div class="brand-sub" id="buildInfo"></div>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="搜索标题 / 正文  (/)" autocomplete="off" spellcheck="false">
+      <div id="results" class="results" hidden></div>
+    </div>
+    <nav id="tree" class="tree"></nav>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn" aria-label="目录">☰</button>
+      <div id="crumb" class="crumb"></div>
+      <div class="top-right">
+        <a id="notionLink" class="ghost-btn" target="_blank" rel="noreferrer">在 Notion 打开 ↗</a>
+        <button id="themeBtn" class="icon-btn" aria-label="切换主题">◐</button>
+      </div>
+    </header>
+    <div class="content-wrap">
+      <article id="content" class="content"></article>
+      <aside id="toc" class="toc"></aside>
+    </div>
+    <footer class="foot" id="foot"></footer>
+  </main>
+</div>
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
